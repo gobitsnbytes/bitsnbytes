@@ -201,8 +201,6 @@ Because many participants are minors, the Foundation enforces rigorous safety pr
 - **Hack4Good v0:** Archived 24-hour Agentic AI hackathon in Lucknow with 425 registrations, 110 on-ground attendees, and a ₹35,000 prize pool.
 - **Execron 1.0:** Co-hosted AI Hackathon & Workshop at IIT Kanpur for students in Classes 9–12.
 - **GitHub Copilot Dev Days:** Hosted community developer event focused on AI-assisted coding in Lucknow.
-- **Lucknow Build Guild:** Free hardware workshop and meetup for local tech people.
-- **Regional Space Apps Hackathon:** 300+ participants.
 - **Regional Hackathon Series (upcoming):** City qualifiers across India, with the finale at IIT Bombay on Dec 17–18.
 
 ### Community Partnerships
